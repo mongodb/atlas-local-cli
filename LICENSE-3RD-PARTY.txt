@@ -2574,8 +2574,8 @@ OVERVIEW OF LICENSES:
 -----------------------------------------------------------------------------
                         Apache License 2.0
         applies to: 
-        - clap 4.6.9 (https://github.com/clap-rs/clap)
-        - clap_builder 4.6.7 (https://github.com/clap-rs/clap)
+        - clap 4.6.10 (https://github.com/clap-rs/clap)
+        - clap_builder 4.6.10 (https://github.com/clap-rs/clap)
         - clap_derive 4.6.9 (https://github.com/clap-rs/clap)
 -----------------------------------------------------------------------------
 
@@ -6680,7 +6680,7 @@ limitations under the License.
 -----------------------------------------------------------------------------
                         Apache License 2.0
         applies to: 
-        - anyhow 1.0.104 (https://github.com/dtolnay/anyhow)
+        - anyhow 1.0.105 (https://github.com/dtolnay/anyhow)
         - arraydeque 0.5.1 (https://github.com/andylokandy/arraydeque)
         - async-trait 0.1.92 (https://github.com/dtolnay/async-trait)
         - bollard-stubs 1.53.1-rc.29.3.1 (https://crates.io/crates/bollard-stubs)
