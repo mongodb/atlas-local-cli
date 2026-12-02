@@ -64,6 +64,19 @@ cargo build
 cargo test
 ```
 
+The end-to-end tests exercise the deployment and Search workflows against a running
+Atlas Local Docker image. They are gated behind the `e2e-tests` feature:
+
+```bash
+cargo test --features e2e-tests
+```
+
+Set `ATLAS_LOCAL_IMAGE_TAG` to run them against a specific image tag (default `latest`):
+
+```bash
+ATLAS_LOCAL_IMAGE_TAG=9.0 cargo test --features e2e-tests
+```
+
 ## License
 
 See [LICENSE](LICENSE) for details.
