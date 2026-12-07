@@ -269,6 +269,7 @@ jobs:
     name: E2E image tags
     if: github.event_name == 'push' || github.event_name == 'schedule'
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     outputs:
       tags: ${{ steps.tags.outputs.tags }}
     steps:
@@ -296,10 +297,14 @@ jobs:
 
           tags=()
           for tag in $minors preview; do
-            # Skip versions the image has not published to Docker Hub yet.
-            if curl -fsS -o /dev/null "https://hub.docker.com/v2/repositories/mongodb/mongodb-atlas-local/tags/$tag"; then
-              tags+=("\"$tag\"")
-            fi
+            # Only a 404 means the image has not published the tag yet. Anything
+            # else, such as a rate limit, must not silently drop the tag.
+            code=$(curl -sS -o /dev/null -w '%{http_code}' --max-time 30 "https://hub.docker.com/v2/repositories/mongodb/mongodb-atlas-local/tags/$tag")
+            case "$code" in
+              200) tags+=("\"$tag\"") ;;
+              404) echo "tag $tag is not published yet, skipping" ;;
+              *) echo "unexpected response checking tag $tag: HTTP $code" >&2; exit 1 ;;
+            esac
           done
 
           if [[ ${#tags[@]} -eq 0 ]]; then
