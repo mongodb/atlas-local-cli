@@ -215,15 +215,11 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v6
 
-      - name: Install dependencies
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y curl gcc libc6-dev libdbus-1-dev
-
       - name: Install Atlas CLI
         run: |
-          # Install dependencies
-          sudo apt-get install -y gnupg curl
+          sudo apt-get update
+          # libdbus-1-dev is the only build dependency not preinstalled on the runner.
+          sudo apt-get install -y libdbus-1-dev gnupg
           # Add MongoDB public key
           curl -fsSL https://pgp.mongodb.com/server-8.0.asc | sudo gpg -o /usr/share/keyrings/mongodb-server-8.0.gpg --dearmor
           # Add MongoDB repository
@@ -329,15 +325,11 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v6
 
-      - name: Install dependencies
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y curl gcc libc6-dev libdbus-1-dev
-      
       - name: Install Atlas CLI
         run: |
-          # Install dependencies
-          sudo apt-get install -y gnupg curl
+          sudo apt-get update
+          # libdbus-1-dev is the only build dependency not preinstalled on the runner.
+          sudo apt-get install -y libdbus-1-dev gnupg
           # Add MongoDB public key
           curl -fsSL https://pgp.mongodb.com/server-8.0.asc | sudo gpg -o /usr/share/keyrings/mongodb-server-8.0.gpg --dearmor
           # Add MongoDB repository
