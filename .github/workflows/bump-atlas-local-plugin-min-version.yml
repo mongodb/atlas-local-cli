@@ -52,7 +52,7 @@ jobs:
       - name: Get APIX Bot token
         if: steps.parse-plan.outputs.skip != 'true'
         id: app-token
-        uses: mongodb/apix-action/token@8549161120ce38b1e132ff833302a0ecbde58038
+        uses: mongodb/apix-action/token@791057f2ccd909755d6c1b7d661773a14816a4c1 # main
         with:
           app-id: ${{ secrets.APIXBOT_APP_ID }}
           private-key: ${{ secrets.APIXBOT_APP_PEM }}
