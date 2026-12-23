@@ -25,7 +25,7 @@ jobs:
     steps:
       - name: Set Apix Bot token
         id: app-token
-        uses: mongodb/apix-action/token@6c3fde402c21942fa46cde003f190c2b23c59530
+        uses: mongodb/apix-action/token@791057f2ccd909755d6c1b7d661773a14816a4c1 # v22
         with:
           app-id: ${{ secrets.APIXBOT_APP_ID }}
           private-key: ${{ secrets.APIXBOT_APP_PEM }}
