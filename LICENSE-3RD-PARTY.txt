@@ -5198,10 +5198,10 @@ limitations under the License.
         - thread_local 1.1.9 (https://github.com/Amanieu/thread_local-rs)
         - typed-builder-macro 0.22.0 (https://github.com/idanarye/rust-typed-builder)
         - typed-builder-macro 0.23.2 (https://github.com/idanarye/rust-typed-builder)
-        - typed-builder-macro 0.24.0 (https://github.com/idanarye/rust-typed-builder)
+        - typed-builder-macro 0.24.1 (https://github.com/idanarye/rust-typed-builder)
         - typed-builder 0.22.0 (https://github.com/idanarye/rust-typed-builder)
         - typed-builder 0.23.2 (https://github.com/idanarye/rust-typed-builder)
-        - typed-builder 0.24.0 (https://github.com/idanarye/rust-typed-builder)
+        - typed-builder 0.24.1 (https://github.com/idanarye/rust-typed-builder)
         - ucd-trie 0.1.7 (https://github.com/BurntSushi/ucd-generate)
         - unicode-bidi 0.3.18 (https://github.com/servo/unicode-bidi)
         - unicode-normalization 0.1.25 (https://github.com/unicode-rs/unicode-normalization)
@@ -6702,7 +6702,7 @@ limitations under the License.
         - jni-macros 0.22.4 (https://github.com/jni-rs/jni-rs)
         - jni-sys-macros 0.4.1 (https://github.com/jni-rs/jni-sys)
         - jni 0.22.4 (https://github.com/jni-rs/jni-rs)
-        - libc 0.2.186 (https://github.com/rust-lang/libc)
+        - libc 0.2.192 (https://github.com/rust-lang/libc)
         - linux-keyutils 0.2.4 (https://github.com/landhb/linux-keyutils)
         - litrs 1.0.0 (https://github.com/LukasKalbertodt/litrs)
         - mongodb-internal-macros 3.11.0 (https://github.com/mongodb/mongo-rust-driver)
@@ -6733,8 +6733,8 @@ limitations under the License.
         - syn 2.0.117 (https://github.com/dtolnay/syn)
         - syn 3.0.10 (https://github.com/dtolnay/syn)
         - tagptr 0.2.0 (https://github.com/oliver-giersch/tagptr.git)
-        - thiserror-impl 2.0.21 (https://github.com/dtolnay/thiserror)
-        - thiserror 2.0.21 (https://github.com/dtolnay/thiserror)
+        - thiserror-impl 2.0.24 (https://github.com/dtolnay/thiserror)
+        - thiserror 2.0.24 (https://github.com/dtolnay/thiserror)
         - time-core 0.1.8 (https://github.com/time-rs/time)
         - time-macros 0.2.27 (https://github.com/time-rs/time)
         - time 0.3.47 (https://github.com/time-rs/time)
@@ -7400,7 +7400,7 @@ THE SOFTWARE IS PROVIDED "AS IS" AND ISC DISCLAIMS ALL WARRANTIES WITH REGARD TO
 -----------------------------------------------------------------------------
                         MIT License
         applies to: 
-        - mio 1.2.4 (https://github.com/tokio-rs/mio)
+        - mio 1.2.6 (https://github.com/tokio-rs/mio)
 -----------------------------------------------------------------------------
 
 Copyright (c) 2014 Carl Lerche and other MIO contributors
@@ -8352,7 +8352,7 @@ USE OR OTHER DEALINGS IN THE SOFTWARE.
                         MIT License
         applies to: 
         - tokio-util 0.7.18 (https://github.com/tokio-rs/tokio)
-        - tokio 1.54.2 (https://github.com/tokio-rs/tokio)
+        - tokio 1.55.0 (https://github.com/tokio-rs/tokio)
 -----------------------------------------------------------------------------
 
 MIT License
