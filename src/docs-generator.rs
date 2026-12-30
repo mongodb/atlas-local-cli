@@ -44,7 +44,8 @@ fn main() -> Result<()> {
         *c = c.clone().hide(should_hide);
     });
 
-    let root_command = Command::from_clap_recursive(&root, BTreeMap::new()).unwrap();
+    let root_command = Command::from_clap_recursive(&root, BTreeMap::new())
+        .context("Failed to build command tree")?;
     let CommandData::Node(root_child_commands) = root_command.data else {
         bail!("Root command data is not a node");
     };
